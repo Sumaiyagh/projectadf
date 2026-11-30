@@ -1,0 +1,16 @@
+{
+	"name": "spotify-project-sumi",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "222c6401-9d9a-48c8-9d85-6991b3253b8a",
+		"tenantId": "7bf3073a-e8fa-46cb-9d99-4a9608c478c8"
+	}
+}
